@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <p id="op1"></p>
+    <p id="op2"></p>
+    <p id="op3"></p>
+    <p id="op4"></p>
+    <p id="op5"></p>
+    <p id="op6"></p>
+    <p id="op7"></p>
+
+    <script>
+        let a = 10;
+        a = 10;
+        document.getElementById("op1").innerHTML = "Result: " + a;
+
+        let b = 10;
+        b += 5;
+        document.getElementById("op2").innerHTML = "Result: " + b;
+
+        let c = 10;
+        c -= 5;
+        document.getElementById("op3").innerHTML = "Result: " + c;
+
+        let d = 10;
+        d *= 5;
+        document.getElementById("op4").innerHTML = "Result: " + d;
+
+        let e = 10;
+        e /= 5;
+        document.getElementById("op5").innerHTML = "Result: " + e;
+
+        let f = 10;
+        let remainder = f % 3;
+        document.getElementById("op6").innerHTML = "Result: " + remainder;
+
+        let g = 5;
+        let power = g ** 2;
+        document.getElementById("op7").innerHTML = "Result: " + power;
+    </script>
+
+</body>
+</html>

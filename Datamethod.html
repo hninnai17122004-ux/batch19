@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Date Methods</title>
+</head>
+
+<body>
+
+    <p id="y"></p>
+    <p id="m"></p>
+    <p id="d_date"></p>
+    <p id="day"></p>
+    <p id="h"></p>
+    <p id="min"></p>
+    <p id="s"></p>
+    <p id="ms"></p>
+    <p id="t"></p>
+
+    <script>
+        let d = new Date();
+
+        let year = d.getFullYear();
+        document.getElementById("y").innerHTML = "Full Year: " + year;
+
+        let month = d.getMonth() + 1;
+        document.getElementById("m").innerHTML = "Month: " + month;
+
+        let date = d.getDate();
+        document.getElementById("d_date").innerHTML = "Date: " + date;
+
+        let day = d.getDay();
+        document.getElementById("day").innerHTML = "Day: " + day;
+
+        let hours = d.getHours();
+        document.getElementById("h").innerHTML = "Hours: " + hours;
+
+        let minutes = d.getMinutes();
+        document.getElementById("min").innerHTML = "Minutes: " + minutes;
+
+        let seconds = d.getSeconds();
+        document.getElementById("s").innerHTML = "Seconds: " + seconds;
+
+        let milliseconds = d.getMilliseconds();
+        document.getElementById("ms").innerHTML = "Milliseconds: " + milliseconds;
+
+        let time = d.getTime();
+        document.getElementById("t").innerHTML = "Time: " + time;
+    </script>
+
+</body>
+
+</html>
